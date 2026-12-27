@@ -1,0 +1,635 @@
+{
+  "version": 1,
+  "updated": "2026-12-27T13:01:55Z",
+  "site": {
+    "name": "Vava Effects",
+    "person": "Vanessa Nalwoga",
+    "url": "https://YOUR-USERNAME.github.io/vava-effects",
+    "tagline": "The art of beauty. The magic of effects.",
+    "description": "Vava Effects is the SFX makeup studio of Vanessa Nalwoga in Kampala, Uganda: wounds and burns, hair and beauty, continuity and costume for film, television and advertising.",
+    "locale": "en_UG",
+    "themeColor": "#0C1623",
+    "ogImage": "assets/img/og.jpg",
+    "ogImageAlt": "Vava Effects logo: an SFX makeup artist's mark, with the tagline The art of beauty. The magic of effects."
+  },
+  "contact": {
+    "phone": "+256 709 791 168",
+    "whatsapp": "256709791168",
+    "whatsappMessage": "Hello Vava Effects, I would like to talk about a makeup / SFX booking.",
+    "email": "nalwogavanessa6@gmail.com",
+    "city": "Kampala",
+    "area": "Bunamwaya",
+    "country": "Uganda",
+    "countryCode": "UG"
+  },
+  "social": [
+    {
+      "label": "Instagram",
+      "handle": "@vava_effects",
+      "url": "https://www.instagram.com/vava_effects/"
+    },
+    {
+      "label": "TikTok",
+      "handle": "@vavaeffects",
+      "url": "https://www.tiktok.com/@vavaeffects"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@vavaeffects-l7x",
+      "url": "https://www.youtube.com/@vavaeffects-l7x"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Vava Effects",
+      "url": ""
+    }
+  ],
+  "affiliation": "Makeup Artist and Hairstylist Guild of Uganda",
+  "pages": {
+    "home": {
+      "title": "Vava Effects | SFX Makeup Artist in Kampala, Uganda",
+      "description": "Vava Effects is Vanessa Nalwoga's film makeup studio in Kampala: SFX wounds and burns, hair and beauty, continuity and costume for film, TV and advertising."
+    },
+    "about": {
+      "title": "About Vanessa Nalwoga | Vava Effects, Kampala",
+      "description": "Meet Vanessa Nalwoga, the Kampala makeup and SFX artist behind Vava Effects: her story, training and approach to believable screen effects.",
+      "h1": "Meet Vanessa Nalwoga",
+      "intro": "Makeup and special effects artist, costume designer and the person behind Vava Effects."
+    },
+    "work": {
+      "title": "SFX Makeup Portfolio: Burns, Wounds, Costume | Vava Effects",
+      "description": "See the Vava Effects SFX makeup portfolio: burns, wounds, trauma effects, behind the scenes and costume work by Vanessa Nalwoga in Kampala, Uganda.",
+      "h1": "Selected work",
+      "intro": "Burns, wounds and trauma effects, built for camera. Tap any picture to see it larger."
+    },
+    "videos": {
+      "title": "Videos | Vava Effects SFX Makeup, Kampala",
+      "description": "Watch SFX makeup process films and showreels from Vava Effects, the studio of Vanessa Nalwoga in Kampala, Uganda.",
+      "h1": "Videos",
+      "intro": "Process films and showreels from the Vava Effects studio."
+    },
+    "services": {
+      "title": "SFX Makeup Services and Film Credits | Vava Effects",
+      "description": "SFX makeup, wounds and burns, hair and beauty, continuity and costume design for film and TV in Uganda, plus selected credits from Vava Effects.",
+      "h1": "Services & credits",
+      "intro": "What Vanessa does on set, and some of the productions she has worked on."
+    },
+    "recognition": {
+      "title": "Training and Client Feedback | Vava Effects",
+      "description": "Workshop certificates and client feedback for Vanessa Nalwoga, SFX makeup artist at Vava Effects in Kampala, Uganda.",
+      "h1": "Recognition",
+      "intro": "Training certificates and kind words from the people she has worked with."
+    },
+    "contact": {
+      "title": "Book an SFX Makeup Artist in Kampala | Vava Effects",
+      "description": "Book Vava Effects for your film, TV, advertising or fashion project in Kampala. Message Vanessa on WhatsApp +256 709 791 168 or send an email.",
+      "h1": "Book Vava Effects",
+      "intro": "Tell us about your script, your schedule and your location. Vanessa replies on WhatsApp fastest."
+    }
+  },
+  "home": {
+    "kicker": "Kampala, Uganda",
+    "h1": "SFX makeup that looks real on camera.",
+    "text": "Vanessa Nalwoga is a Kampala-based makeup and special effects artist. Wounds, burns, continuity, hair, beauty and costume for film, television and advertising.",
+    "ctaPrimary": "Book Vanessa",
+    "ctaSecondary": "See the work",
+    "heroImage": {
+      "src": "assets/img/sfx_burnface.webp",
+      "alt": "SFX makeup burn effect covering a model's face, neck and shoulder",
+      "w": 1004,
+      "h": 1255
+    },
+    "heroCaption": "Burn effect: face, neck and shoulder",
+    "trust": [
+      "Based in Kampala, Uganda",
+      "Member, Makeup Artist and Hairstylist Guild of Uganda",
+      "Trained at the Karakta and Film & Culture Market workshops, 2025"
+    ],
+    "marquee": [
+      "SFX makeup",
+      "Burns and wounds",
+      "Continuity",
+      "Hair and beauty",
+      "Costume design",
+      "Character development"
+    ],
+    "featuredHeading": "Wounds, burns and the details that make them believable",
+    "featuredWork": [
+      "burn-face",
+      "knee-laceration",
+      "eye-trauma",
+      "runway-karakta",
+      "abdominal-wound",
+      "burn-seated"
+    ],
+    "ctaTitle": "Let's make it believable.",
+    "ctaText": "Planning a shoot? Send Vanessa your script, dates and location and she will tell you what the effects need."
+  },
+  "about": {
+    "paragraphs": [
+      "Vanessa Nalwoga, professionally known as Vava Effects, is a Kampala-based makeup and special effects artist whose work brings screen characters and creative concepts to life through thoughtful visual transformation. Her practice covers special effects (SFX) makeup, hair, beauty makeup and on-set continuity, with additional creative work in costume design and character development.",
+      "Her SFX work includes the design and continuity of screen effects such as bruising, cuts, blood, sweat, dirt, tears and the visible signs of physical exertion. She works closely from the screenplay and scene requirements, keeping a character's appearance believable and consistent across shots throughout a shooting schedule.",
+      "Her creative approach also draws on cultural expression and traditional Ugandan textures and materials, including raffia, in costume and character design. She combines practical on-set requirements with distinctive visual storytelling and culturally grounded artistry.",
+      "A member of the Makeup Artist and Hairstylist Guild of Uganda, Vanessa welcomes collaboration with producers, directors, production designers and creative teams across film, television, advertising, music videos, theatre and fashion."
+    ],
+    "statementTitle": "In her own words",
+    "statement": [
+      "My inspiration to pursue film makeup came from a short film titled Jimbi, which was screened at the National Theatre in 2025. I was deeply impressed by its special effects, and having always been drawn to doing what others find difficult since childhood, I felt a true sense of belonging for the first time after trying several other paths.",
+      "I began practicing makeup in January 2026, and on my birthday, 1st May 2026, I realized it was more than a passion, it was a career. Since then, my perspective has changed, and I have embraced film makeup as a business.",
+      "What has kept me moving forward is my trust in God and my commitment to consistency."
+    ],
+    "facts": [
+      {
+        "label": "Based in",
+        "value": "Kampala, Bunamwaya, Uganda"
+      },
+      {
+        "label": "Specialities",
+        "value": "SFX makeup, hair and beauty, continuity, costume"
+      },
+      {
+        "label": "Affiliation",
+        "value": "Makeup Artist and Hairstylist Guild of Uganda"
+      },
+      {
+        "label": "Training",
+        "value": "Karakta Film Makeup, Costume Design and Hair Exhibition Workshop (May 2025); Film Makeup (SFX) workshop, Film & Culture Market (September 2025)"
+      }
+    ],
+    "portrait": {
+      "src": "assets/img/head.webp",
+      "alt": "Black and white portrait of Vanessa Nalwoga, makeup and SFX artist",
+      "w": 1000,
+      "h": 1250
+    },
+    "portrait2": {
+      "src": "assets/img/portrait.webp",
+      "alt": "Vanessa Nalwoga in a denim jacket in front of an event backdrop",
+      "w": 800,
+      "h": 1000
+    }
+  },
+  "services": [
+    {
+      "title": "SFX makeup and prosthetic effects",
+      "text": "Screen-ready character effects designed around the story and the production."
+    },
+    {
+      "title": "Wounds and injury simulation",
+      "text": "Bruises, cuts, blood, sweat, dirt and tears, built to read believably on camera."
+    },
+    {
+      "title": "Hair and beauty for screen",
+      "text": "Beauty and hair looks designed to suit the character and the production."
+    },
+    {
+      "title": "Makeup continuity",
+      "text": "Scene-by-scene breakdowns so a character looks the same from first shot to last."
+    },
+    {
+      "title": "Costume design",
+      "text": "Culturally inspired costume and character styling, including traditional Ugandan textures and raffia."
+    },
+    {
+      "title": "Character development",
+      "text": "Creative visual concepts that give each character a distinct look and story."
+    },
+    {
+      "title": "Product planning and estimates",
+      "text": "Makeup requirements and product estimates prepared in advance for producers."
+    },
+    {
+      "title": "Creative collaboration",
+      "text": "Works with producers, directors, production designers and creative teams."
+    }
+  ],
+  "process": [
+    {
+      "title": "Read the script",
+      "text": "Study the screenplay and brief to understand each character and scene."
+    },
+    {
+      "title": "Break down the scenes",
+      "text": "Plan the effects and the continuity between shots."
+    },
+    {
+      "title": "Plan products and estimates",
+      "text": "Work out what is needed so producers can budget ahead."
+    },
+    {
+      "title": "Design and prepare",
+      "text": "Prepare the looks and effects for each character."
+    },
+    {
+      "title": "Apply and maintain on set",
+      "text": "Apply the effects and keep every shot consistent through the schedule."
+    }
+  ],
+  "credits": [
+    {
+      "id": "wwr",
+      "title": "When the Water Rises",
+      "by": "Kaitana",
+      "role": "Makeup and costume",
+      "poster": {
+        "src": "assets/img/poster_wwr.webp",
+        "alt": "Poster for When the Water Rises showing a hooded figure in a green and gold painted mask",
+        "w": 760,
+        "h": 1014
+      }
+    },
+    {
+      "id": "sakata",
+      "title": "Sakata Nation",
+      "by": "Consolanta Nantambi",
+      "role": "Makeup and costume",
+      "poster": {
+        "src": "assets/img/poster_sakata.webp",
+        "alt": "Poster for Sakata Nation, Onywa Biki with three characters in warm orange tones",
+        "w": 700,
+        "h": 1050
+      }
+    },
+    {
+      "id": "mas",
+      "title": "My Authentic Self",
+      "by": "Reach A Hand Africa, directed by David Mukama",
+      "role": "Makeup and SFX, costume design",
+      "poster": {
+        "src": "assets/img/poster_mas.webp",
+        "alt": "Poster for My Authentic Self with a glitching face and the cast and crew credits",
+        "w": 760,
+        "h": 1065
+      }
+    },
+    {
+      "id": "flea",
+      "title": "FLEA",
+      "by": "Afri Wood Studios",
+      "role": "",
+      "poster": null
+    },
+    {
+      "id": "youturn",
+      "title": "You-Turn",
+      "by": "Elly E. Debuni",
+      "role": "",
+      "poster": null
+    },
+    {
+      "id": "karakta",
+      "title": "KARAKTA Africa 2026",
+      "by": "Runway showcase",
+      "role": "",
+      "poster": null
+    },
+    {
+      "id": "flesh",
+      "title": "Ugandan by Flesh and Blood",
+      "by": "Conceptual creative campaign",
+      "role": "",
+      "poster": null
+    }
+  ],
+  "work": {
+    "categories": [
+      {
+        "id": "burns",
+        "label": "Burns and fire"
+      },
+      {
+        "id": "wounds",
+        "label": "Wounds and trauma"
+      },
+      {
+        "id": "process",
+        "label": "Process and behind the scenes"
+      },
+      {
+        "id": "costume",
+        "label": "Costume and runway"
+      },
+      {
+        "id": "films",
+        "label": "Film posters"
+      }
+    ],
+    "items": [
+      {
+        "id": "burn-face",
+        "category": "burns",
+        "title": "Face, neck and shoulder burn",
+        "caption": "Burn effect: face, neck and shoulder",
+        "image": {
+          "src": "assets/img/sfx_burnface.webp",
+          "alt": "SFX makeup burn effect covering a model's face, neck and shoulder",
+          "w": 1004,
+          "h": 1255
+        }
+      },
+      {
+        "id": "burn-seated",
+        "category": "burns",
+        "title": "Full-body burn on location",
+        "caption": "Full-body burn effect on location",
+        "image": {
+          "src": "assets/img/sfx_burnseat.webp",
+          "alt": "Actor with a full-body burn effect sitting in a forest on location",
+          "w": 1004,
+          "h": 1254
+        }
+      },
+      {
+        "id": "burn-lying",
+        "category": "burns",
+        "title": "Burn effect on location",
+        "caption": "Burn effect on location",
+        "image": {
+          "src": "assets/img/sfx_burnlie.webp",
+          "alt": "Actor lying on the ground with a burn effect on skin and clothes",
+          "w": 1180,
+          "h": 842
+        }
+      },
+      {
+        "id": "knee-burns",
+        "category": "burns",
+        "title": "Blistered burn wounds",
+        "caption": "Blistered burn wounds: knee",
+        "image": {
+          "src": "assets/img/sfx_kneeburn.webp",
+          "alt": "Two blistered burn wound effects painted on a knee",
+          "w": 1180,
+          "h": 843
+        }
+      },
+      {
+        "id": "abdominal-wound",
+        "category": "wounds",
+        "title": "Abdominal wound",
+        "caption": "Abdominal wound effect",
+        "image": {
+          "src": "assets/img/sfx_belly.webp",
+          "alt": "Prosthetic abdominal wound effect on an actor lying in a vehicle",
+          "w": 1004,
+          "h": 1255
+        }
+      },
+      {
+        "id": "leg-injury",
+        "category": "wounds",
+        "title": "Severe leg injury",
+        "caption": "Severe leg injury on location",
+        "image": {
+          "src": "assets/img/sfx_leg.webp",
+          "alt": "Actor lying on the forest floor with a severe leg injury effect",
+          "w": 1004,
+          "h": 1254
+        }
+      },
+      {
+        "id": "eye-trauma",
+        "category": "wounds",
+        "title": "Eye and mouth trauma",
+        "caption": "Facial trauma: eye and mouth wounds",
+        "image": {
+          "src": "assets/img/sfx_eye.webp",
+          "alt": "Facial trauma makeup with an eye wound and a cut at the mouth",
+          "w": 1004,
+          "h": 1255
+        }
+      },
+      {
+        "id": "face-cuts",
+        "category": "wounds",
+        "title": "Facial cuts on location",
+        "caption": "Wound effect: fresh cuts across the face",
+        "image": {
+          "src": "assets/img/sfx_facecuts.webp",
+          "alt": "SFX makeup on a seated person's face: red cut wounds across the forehead and cheek and a glossy, swollen skin finish, with a makeup artist's hand in the foreground",
+          "w": 859,
+          "h": 1080
+        }
+      },
+      {
+        "id": "forehead-injury",
+        "category": "wounds",
+        "title": "Forehead, nose and lip",
+        "caption": "Facial injury: forehead, nose and lip",
+        "image": {
+          "src": "assets/img/sfx_forehead.webp",
+          "alt": "Facial injury makeup with wounds on the forehead, nose and lip",
+          "w": 1004,
+          "h": 1255
+        }
+      },
+      {
+        "id": "knee-laceration",
+        "category": "wounds",
+        "title": "Open laceration",
+        "caption": "Open laceration: knee",
+        "image": {
+          "src": "assets/img/sfx_kneecut.webp",
+          "alt": "Open laceration effect on a knee",
+          "w": 1004,
+          "h": 1255
+        }
+      },
+      {
+        "id": "arm-graze",
+        "category": "wounds",
+        "title": "Graze and open wound",
+        "caption": "Graze and open wound: arm",
+        "image": {
+          "src": "assets/img/sfx_arm.webp",
+          "alt": "Graze and open wound effect on a child's arm",
+          "w": 1180,
+          "h": 842
+        }
+      },
+      {
+        "id": "throat-wound",
+        "category": "wounds",
+        "title": "Throat wound",
+        "caption": "Throat wound effect",
+        "image": {
+          "src": "assets/img/sfx_childneck.webp",
+          "alt": "Throat wound effect on a child actor lying on a bench",
+          "w": 1180,
+          "h": 885
+        }
+      },
+      {
+        "id": "latex-wip",
+        "category": "process",
+        "title": "Latex wound, in progress",
+        "caption": "Work in progress: latex wound",
+        "image": {
+          "src": "assets/img/sfx_latexwip.webp",
+          "alt": "Latex wound effect being built up on an actor's abdomen",
+          "w": 1180,
+          "h": 843
+        }
+      },
+      {
+        "id": "bts-burn-1",
+        "category": "process",
+        "title": "Applying burn effects",
+        "caption": "On location: applying burn effects",
+        "image": {
+          "src": "assets/img/bts1.webp",
+          "alt": "Two makeup artists applying burn and blood effects to an actor on location",
+          "w": 800,
+          "h": 1000
+        }
+      },
+      {
+        "id": "bts-burn-2",
+        "category": "process",
+        "title": "Building a full-body burn",
+        "caption": "Building a full-body burn on set",
+        "image": {
+          "src": "assets/img/bts2.webp",
+          "alt": "Makeup team building a full-body burn effect outdoors",
+          "w": 800,
+          "h": 1000
+        }
+      },
+      {
+        "id": "bts-throat",
+        "category": "process",
+        "title": "Applying a throat wound",
+        "caption": "Applying a throat wound effect",
+        "image": {
+          "src": "assets/img/bts3.webp",
+          "alt": "A makeup artist's hand applying a throat wound effect to a child actor",
+          "w": 800,
+          "h": 1000
+        }
+      },
+      {
+        "id": "runway-karakta",
+        "category": "costume",
+        "title": "KARAKTA runway showcase",
+        "caption": "KARAKTA runway showcase: styling with woven collar detail",
+        "image": {
+          "src": "assets/img/runway.webp",
+          "alt": "Model on the KARAKTA runway in a red garment with a woven collar",
+          "w": 1500,
+          "h": 1000
+        }
+      },
+      {
+        "id": "poster-wwr",
+        "category": "films",
+        "title": "When the Water Rises",
+        "caption": "Film poster: When the Water Rises (makeup and costume)",
+        "image": {
+          "src": "assets/img/poster_wwr.webp",
+          "alt": "Poster for When the Water Rises showing a hooded figure in a green and gold painted mask",
+          "w": 760,
+          "h": 1014
+        }
+      },
+      {
+        "id": "poster-sakata",
+        "category": "films",
+        "title": "Sakata Nation",
+        "caption": "Film poster: Sakata Nation (makeup and costume)",
+        "image": {
+          "src": "assets/img/poster_sakata.webp",
+          "alt": "Poster for Sakata Nation, Onywa Biki with three characters in warm orange tones",
+          "w": 700,
+          "h": 1050
+        }
+      },
+      {
+        "id": "poster-mas",
+        "category": "films",
+        "title": "My Authentic Self",
+        "caption": "Film poster: My Authentic Self (makeup and SFX, costume design)",
+        "image": {
+          "src": "assets/img/poster_mas.webp",
+          "alt": "Poster for My Authentic Self with a glitching face and the cast and crew credits",
+          "w": 760,
+          "h": 1065
+        }
+      }
+    ]
+  },
+  "videos": [],
+  "recognition": {
+    "awards": [],
+    "certificates": [
+      {
+        "id": "fcm",
+        "title": "Workshop on Film Makeup (SFX)",
+        "issuer": "Film & Culture Market, organised by the Kampala Film Development Foundation with Saladin Media Advertising",
+        "date": "15 to 17 September 2025",
+        "image": {
+          "src": "assets/img/cert1.webp",
+          "alt": "Certificate of completion for a three-day workshop on film makeup (SFX), September 2025",
+          "w": 1300,
+          "h": 1043
+        }
+      },
+      {
+        "id": "karakta",
+        "title": "Karakta Film Makeup, Costume Design and Hair Exhibition Workshop",
+        "issuer": "Karakta Exhibition",
+        "date": "19 to 21 May 2025",
+        "image": {
+          "src": "assets/img/cert2.webp",
+          "alt": "Karakta certificate of completion for the film makeup, costume design and hair exhibition workshop, May 2025",
+          "w": 1300,
+          "h": 957
+        }
+      }
+    ],
+    "testimonials": [
+      {
+        "id": "t1",
+        "quote": "Thank you so much for yesterday. You really made work so easy and enjoyable. I appreciate everything and your talent.",
+        "who": "Actor, after a recent shoot",
+        "image": {
+          "src": "assets/img/fb1.webp",
+          "alt": "Screenshot of a thank-you message from an actor to Vava Effects",
+          "w": 899,
+          "h": 890
+        }
+      },
+      {
+        "id": "t2",
+        "quote": "It was lovely meeting you yesterday and working with you. You're such a sweet soul.",
+        "who": "Assistant director, after a recent shoot",
+        "image": {
+          "src": "assets/img/fb2.webp",
+          "alt": "Screenshot of a thank-you message from an assistant director to Vava Effects",
+          "w": 899,
+          "h": 890
+        }
+      },
+      {
+        "id": "t3",
+        "quote": "It was really good, thank you.",
+        "who": "Client, on her makeup credit",
+        "image": {
+          "src": "assets/img/fb3.webp",
+          "alt": "Screenshot of a client message praising Vava Effects' makeup credit",
+          "w": 899,
+          "h": 890
+        }
+      }
+    ],
+    "testimonialNote": "Messages from clients, shared on Instagram (@vava_effects) and lightly edited for punctuation."
+  },
+  "contactPage": {
+    "bookingTitle": "What to send when you book",
+    "bookingList": [
+      "Your script or a short brief",
+      "Shoot dates and the location",
+      "The effects or looks you need",
+      "Your budget range, if you have one"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Vava Effects</title>
+<meta name="robots" content="noindex,nofollow">
+<!-- The admin may only talk to itself and to GitHub's API. Nothing else. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src https://api.github.com; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top">
+  <strong>Vava Effects &middot; Admin</strong>
+  <span class="sp"></span>
+  <a href="../index.html" target="_blank" rel="noopener">View website</a>
+  <button type="button" id="btnLogout" hidden>Disconnect</button>
+</header>
+
+<main id="app">
+  <!-- 1. CONNECT -->
+  <section id="connect" class="card narrow">
+    <h1>Connect to your website</h1>
+    <p>This page lets you change your website without any code. To save changes it needs a <b>token</b>, which is like a key that lets this page write to your website's GitHub folder.</p>
+
+    <div class="warn"><b>Keep the token secret.</b> Anyone who has it can change your website. Never send it in WhatsApp groups, never post it, never put it on the website. If you ever think someone saw it, delete it on GitHub and make a new one (it takes one minute).</div>
+
+    <details>
+      <summary>How do I get a token? (step by step)</summary>
+      <ol class="how">
+        <li>Open <b>github.com</b> and sign in.</li>
+        <li>Click your round picture (top right), then <b>Settings</b>.</li>
+        <li>Scroll to the very bottom of the left menu and click <b>Developer settings</b>.</li>
+        <li>Click <b>Personal access tokens</b>, then <b>Fine-grained tokens</b>, then <b>Generate new token</b>.</li>
+        <li>Name it <code>website admin</code>. Choose an expiry (90 days is a good choice).</li>
+        <li>Under <b>Repository access</b> choose <b>Only select repositories</b> and pick <b>only your website repository</b>.</li>
+        <li>Under <b>Permissions</b>, open <b>Repository permissions</b>, find <b>Contents</b> and set it to <b>Read and write</b>.</li>
+        <li>Click <b>Generate token</b>. Copy it now. GitHub shows it only once.</li>
+        <li>Paste it in the box below.</li>
+      </ol>
+    </details>
+
+    <form id="connectForm" autocomplete="off">
+      <label>GitHub username (the owner of the repository)<input id="fOwner" required placeholder="for example: vava-effects" autocapitalize="none" spellcheck="false"></label>
+      <label>Repository name<input id="fRepo" required placeholder="for example: vava-effects" autocapitalize="none" spellcheck="false"></label>
+      <label>Branch<input id="fBranch" value="main" required autocapitalize="none" spellcheck="false"></label>
+      <label>Token<input id="fToken" type="password" required autocomplete="off" placeholder="github_pat_..." spellcheck="false"></label>
+      <label class="check"><input id="fRemember" type="checkbox"> Remember on this device (only tick this on your own private phone or computer)</label>
+      <button class="primary" type="submit">Connect</button>
+      <p id="connectMsg" class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- 2. EDITOR -->
+  <section id="editor" hidden>
+    <div class="layout">
+      <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+      <div class="panel">
+        <div id="form"></div>
+      </div>
+    </div>
+    <div class="savebar">
+      <span id="dirty" class="dirty">No changes yet</span>
+      <span class="sp"></span>
+      <button type="button" id="btnSave" class="primary" disabled>Save and publish</button>
+    </div>
+    <p id="saveMsg" class="msg bar-msg" role="status" aria-live="polite"></p>
+  </section>
+</main>
+
+<script src="../js/render.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
